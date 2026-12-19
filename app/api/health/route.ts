@@ -5,7 +5,7 @@ export async function GET() {
     {
       status: "ok",
       service: "nimbuslab-ps1",
-      roll_no: "YOUR_FULL_ROLL_NO", // replace with your actual roll number
+      roll_no: "2500320101137", // replace with your actual roll number
       problem: "PS1",
       commit: process.env.VERCEL_GIT_COMMIT_SHA ?? "local",
       timestamp: new Date().toISOString(),
